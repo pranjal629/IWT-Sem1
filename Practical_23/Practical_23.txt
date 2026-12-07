@@ -1,0 +1,137 @@
+PRACTICAL 23
+Subject : Introduction to Web Technologies (26CSE0106)
+Student : Pranjal | Roll No. 2610990901 | G9, Sem 1, BE (CSE)
+Submitted To : Dr. Abhishek Khanna, Assistant Professor, CSE, Chitkara University
+
+AIM
+------------------------------------------------------------
+Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+  Practical_23.html  (code snippet added to index.html of the deployed site)
+  Practical_23.txt
+
+DETAILS (theory / procedure / steps / observations)
+------------------------------------------------------------
+Step 1: Open the existing GitHub repository
+
+1.  Sign in to GitHub.
+
+2.  Open the previously created college-website repository.
+
+3.  Locate the index.html file.
+
+4.  Open the file and select the edit option.
+
+Step 2: Update webpage content
+
+Add or modify the following section in index.html:
+
+<section id="updates">
+
+<h2>Latest College Updates</h2>
+
+<p>
+
+Admissions are now open for the new academic session.
+
+</p>
+
+<p>
+
+Students can check the examination schedule
+
+through the college portal.
+
+</p>
+
+<a href="https://www.example.com">
+
+Visit College Information
+
+</a>
+
+</section>
+
+Step 3: Check and correct broken links
+
+-   Open every navigation link.
+
+-   Check whether the linked pages exist.
+
+-   Correct incorrect file paths.
+
+-   Replace broken links with valid URLs.
+
+-   Check whether image and CSS file paths are correct.
+
+Step 4: Validate HTML and CSS
+
+Use the following validators:
+
+-   HTML: https://validator.w3.org/
+
+-   CSS: https://jigsaw.w3.org/css-validator/
+
+Correct any reported errors and warnings where appropriate.
+
+Step 5: Verify accessibility
+
+Check that:
+
+-   Images contain meaningful alt text.
+
+-   Forms have properly associated labels.
+
+-   Links have descriptive text.
+
+-   Keyboard users can navigate through the webpage.
+
+-   Text has sufficient contrast against its background.
+
+-   Headings follow a logical structure.
+
+Step 6: Test responsive behavior
+
+Open the website in Chrome and use the Device Toolbar.
+
+Test the following screen widths:
+
+  -----------------------------------------------------------------------
+  Device                              Screen width
+  ----------------------------------- -----------------------------------
+  Mobile                              375px
+
+  Tablet                              768px
+
+  Desktop                             1366px
+  -----------------------------------------------------------------------
+
+Check that:
+
+-   Navigation links remain accessible.
+
+-   Images fit within the screen.
+
+-   Text does not overflow.
+
+-   Cards and sections are properly aligned.
+
+-   No horizontal scrolling appears unnecessarily.
+
+Step 7: Save and redeploy changes
+
+1.  Return to the GitHub repository.
+
+2.  Commit the updated files.
+
+3.  Wait for GitHub Pages to complete deployment.
+
+4.  Refresh the published website.
+
+5.  Verify that the latest changes are visible.
+
+RESULT
+------------------------------------------------------------
+The deployed website was maintained by updating content, correcting broken links, validating HTML and CSS, and checking accessibility and responsive behavior.

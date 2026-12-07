@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Menu</title>
+<style>
+* {
+box-sizing: border-box;
+}
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #fff8f1;
+}
+header {
+background: #9c452c;
+color: white;
+text-align: center;
+padding: 25px;
+}
+.menu {
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: stretch;
+flex-wrap: wrap;
+gap: 25px;
+padding: 35px 20px;
+}
+.item {
+flex: 1 1 230px;
+max-width: 280px;
+background: white;
+padding: 18px;
+border-radius: 12px;
+text-align: center;
+box-shadow: 0 3px 12px #00000015;
+}
+.item img {
+width: 100%;
+height: 170px;
+object-fit: cover;
+border-radius: 9px;
+}
+.item h2 {
+color: #9c452c;
+}
+.price {
+font-weight: bold;
+color: #23845e;
+}
+@media (max-width: 600px) {
+.menu {
+flex-direction: column;
+align-items: center;
+}
+.item {
+width: 100%;
+}
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Delicious Food Menu</h1>
+<p>Fresh food, great taste!</p>
+</header>
+<main class="menu">
+<article class="item">
+<img src="pizza.png" alt="Cheese pizza">
+<h2>Cheese Pizza</h2>
+<p>Classic pizza with extra cheese.</p>
+<p class="price">₹249</p>
+</article>
+<article class="item">
+<img src="burger.jpeg" alt="Veg burger">
+<h2>Veg Burger</h2>
+<p>Fresh vegetable burger.</p>
+<p class="price">₹129</p>
+</article>
+<article class="item">
+<img src="pasta.jpeg" alt="White sauce pasta">
+<h2>White Sauce Pasta</h2>
+<p>Creamy pasta with herbs.</p>
+<p class="price">₹199</p>
+</article>
+</main>
+</body>
+</html>

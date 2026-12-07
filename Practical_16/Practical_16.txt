@@ -1,0 +1,17 @@
+PRACTICAL 16
+Subject : Introduction to Web Technologies (26CSE0106)
+Student : Pranjal | Roll No. 2610990901 | G9, Sem 1, BE (CSE)
+Submitted To : Dr. Abhishek Khanna, Assistant Professor, CSE, Chitkara University
+
+AIM
+------------------------------------------------------------
+Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML.
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+  Practical_16.html
+  Practical_16.txt
+
+RESULT
+------------------------------------------------------------
+A webpage was developed using CSS pseudo-classes such as :hover, :focus, :first-child, and :nth-child(), along with pseudo-elements ::before and ::after.

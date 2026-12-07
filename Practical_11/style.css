@@ -1,0 +1,36 @@
+/* External CSS */
+* {
+box-sizing: border-box;
+}
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #f4f6fb;
+color: #263238;
+}
+header {
+background-color: #243b67;
+color: white;
+padding: 25px;
+text-align: center;
+}
+main {
+width: 85%;
+max-width: 850px;
+margin: 30px auto;
+}
+.card {
+background-color: white;
+padding: 25px;
+margin-top: 20px;
+border: 2px solid #dce4f1;
+border-radius: 12px;
+box-shadow: 0 3px 10px #00000012;
+}
+.card h3 {
+color: #247b70;
+}
+.card p {
+font-size: 16px;
+line-height: 1.6;
+}

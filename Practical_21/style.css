@@ -1,0 +1,49 @@
+* {
+box-sizing: border-box;
+}
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #f4f6fb;
+}
+header {
+background: #263f70;
+color: white;
+text-align: center;
+padding: 30px 15px;
+}
+.event {
+width: 90%;
+max-width: 1000px;
+margin: 30px auto;
+padding: 25px;
+background: white;
+border-radius: 12px;
+}
+.gallery {
+display: flex;
+flex-wrap: wrap;
+gap: 20px;
+}
+.gallery img {
+width: calc(33.33% - 14px);
+height: 200px;
+object-fit: cover;
+border-radius: 8px;
+}
+video {
+width: 100%;
+max-width: 700px;
+border-radius: 10px;
+}
+footer {
+background: #263f70;
+color: white;
+text-align: center;
+padding: 18px;
+}
+@media (max-width: 650px) {
+.gallery img {
+width: 100%;
+}
+}

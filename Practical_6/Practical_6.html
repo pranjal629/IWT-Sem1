@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration Form</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+background-color: #eef2f8;
+padding: 20px;
+}
+.container {
+max-width: 600px;
+margin: auto;
+background: white;
+padding: 25px;
+border-radius: 12px;
+}
+h1 {
+text-align: center;
+color: #243b70;
+}
+label {
+display: block;
+margin-top: 15px;
+font-weight: bold;
+}
+input, select, textarea {
+width: 100%;
+padding: 10px;
+margin-top: 6px;
+box-sizing: border-box;
+}
+.option {
+display: inline-block;
+width: auto;
+margin-right: 8px;
+}
+button {
+padding: 10px 20px;
+margin-top: 20px;
+border: none;
+border-radius: 5px;
+background-color: #243b70;
+color: white;
+cursor: pointer;
+}
+button[type="reset"] {
+background-color: #777;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Student Registration</h1>
+<form>
+<label for="name">Full Name:</label>
+<input type="text" id="name" name="name"
+placeholder="Enter your name">
+<label for="email">Email:</label>
+<input type="email" id="email" name="email"
+placeholder="Enter your email">
+<label for="password">Password:</label>
+<input type="password" id="password" name="password"
+placeholder="Enter password">
+<label for="phone">Phone Number:</label>
+<input type="tel" id="phone" name="phone"
+placeholder="Enter phone number">
+<label>Gender:</label>
+<input class="option" type="radio" id="male"
+name="gender" value="Male">
+<label class="option" for="male">Male</label>
+<input class="option" type="radio" id="female"
+name="gender" value="Female">
+<label class="option" for="female">Female</label>
+<input class="option" type="radio" id="other"
+name="gender" value="Other">
+<label class="option" for="other">Other</label>
+<label>Interests:</label>
+<input class="option" type="checkbox"
+id="coding" name="interest" value="Coding">
+<label class="option" for="coding">Coding</label>
+<input class="option" type="checkbox"
+id="sports" name="interest" value="Sports">
+<label class="option" for="sports">Sports</label>
+<input class="option" type="checkbox"
+id="music" name="interest" value="Music">
+<label class="option" for="music">Music</label>
+<label for="course">Select Course:</label>
+<select id="course" name="course">
+<option value="">Choose a course</option>
+<option value="CSE">Computer Science</option>
+<option value="IT">Information Technology</option>
+<option value="ECE">Electronics</option>
+<option value="ME">Mechanical</option>
+</select>
+<label for="address">Address:</label>
+<textarea id="address" name="address"
+rows="4" placeholder="Enter your address"></textarea>
+<button type="submit">Register</button>
+<button type="reset">Reset</button>
+</form>
+</div>
+</body>
+</html>

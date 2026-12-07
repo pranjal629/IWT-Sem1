@@ -1,0 +1,17 @@
+PRACTICAL 7
+Subject : Introduction to Web Technologies (26CSE0106)
+Student : Pranjal | Roll No. 2610990901 | G9, Sem 1, BE (CSE)
+Submitted To : Dr. Abhishek Khanna, Assistant Professor, CSE, Chitkara University
+
+AIM
+------------------------------------------------------------
+Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+  Practical_7.html
+  Practical_7.txt
+
+RESULT
+------------------------------------------------------------
+Enhanced the student registration form by implementing HTML5 form validation using required, pattern, min, max, minlength, maxlength and email attributes.

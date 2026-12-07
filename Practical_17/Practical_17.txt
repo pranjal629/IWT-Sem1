@@ -1,0 +1,17 @@
+PRACTICAL 17
+Subject : Introduction to Web Technologies (26CSE0106)
+Student : Pranjal | Roll No. 2610990901 | G9, Sem 1, BE (CSE)
+Submitted To : Dr. Abhishek Khanna, Assistant Professor, CSE, Chitkara University
+
+AIM
+------------------------------------------------------------
+Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+  Practical_17.html
+  Practical_17.txt
+
+RESULT
+------------------------------------------------------------
+A webpage was developed using CSS transforms, transitions, and keyframe animations to create interactive cards, images, buttons, and animated elements.

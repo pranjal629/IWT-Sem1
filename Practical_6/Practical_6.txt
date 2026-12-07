@@ -1,0 +1,17 @@
+PRACTICAL 6
+Subject : Introduction to Web Technologies (26CSE0106)
+Student : Pranjal | Roll No. 2610990901 | G9, Sem 1, BE (CSE)
+Submitted To : Dr. Abhishek Khanna, Assistant Professor, CSE, Chitkara University
+
+AIM
+------------------------------------------------------------
+A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+  Practical_6.html
+  Practical_6.txt
+
+RESULT
+------------------------------------------------------------
+Created an HTML5 student registration form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas and buttons.

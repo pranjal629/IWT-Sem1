@@ -1,0 +1,17 @@
+PRACTICAL 12
+Subject : Introduction to Web Technologies (26CSE0106)
+Student : Pranjal | Roll No. 2610990901 | G9, Sem 1, BE (CSE)
+Submitted To : Dr. Abhishek Khanna, Assistant Professor, CSE, Chitkara University
+
+AIM
+------------------------------------------------------------
+Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity and inheritance.
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+  Practical_12.html
+  Practical_12.txt
+
+RESULT
+------------------------------------------------------------
+A student profile webpage was created using element, class, ID, attribute, and combined CSS selectors. Specificity and inheritance were also demonstrated.

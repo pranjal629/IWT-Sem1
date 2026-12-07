@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Profile</title>
+<style>
+/* Element selector */
+body {
+font-family: Arial, sans-serif;
+color: #263238;
+background: #f3f6fc;
+}
+/* ID selector */
+#profile {
+max-width: 650px;
+margin: 40px auto;
+padding: 25px;
+background: white;
+border-radius: 12px;
+}
+/* Class selector */
+.highlight {
+color: #2862a8;
+font-weight: bold;
+}
+/* Attribute selector */
+input[type="email"] {
+border: 2px solid #2862a8;
+padding: 9px;
+border-radius: 5px;
+}
+/* Combined selector */
+#profile .details {
+background: #edf3ff;
+padding: 15px;
+border-radius: 8px;
+}
+/* Element selector */
+h1 {
+text-align: center;
+color: #203864;
+}
+/* Specificity demonstration */
+p {
+color: green;
+}
+.special {
+color: orange;
+}
+#important {
+color: red;
+}
+/* Hover pseudo-class */
+button:hover {
+background: #183a78;
+}
+button {
+padding: 10px 18px;
+background: #315da8;
+color: white;
+border: none;
+border-radius: 5px;
+}
+</style>
+</head>
+<body>
+<div id="profile">
+<h1>Student Profile</h1>
+<div class="details">
+<h2 class="highlight">Personal Information</h2>
+<p><strong>Name:</strong> Khwaish Malhotra</p>
+<p><strong>Course:</strong> B.Tech CSE</p>
+<p><strong>Semester:</strong> First</p>
+</div>
+<h2>Contact Details</h2>
+<p class="highlight">
+Email:
+</p>
+<input type="email"
+value="khwaish@example.com"
+readonly>
+<h2>CSS Specificity</h2>
+<p>This paragraph uses an element selector.</p>
+<p class="special">
+This paragraph uses a class selector.
+</p>
+<p class="special" id="important">
+This paragraph uses an ID selector.
+</p>
+<button>View Profile</button>
+</div>
+</body>
+</html>

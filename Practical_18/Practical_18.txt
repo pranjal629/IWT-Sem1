@@ -1,0 +1,17 @@
+PRACTICAL 18
+Subject : Introduction to Web Technologies (26CSE0106)
+Student : Pranjal | Roll No. 2610990901 | G9, Sem 1, BE (CSE)
+Submitted To : Dr. Abhishek Khanna, Assistant Professor, CSE, Chitkara University
+
+AIM
+------------------------------------------------------------
+Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+  Practical_18.html
+  Practical_18.txt
+
+RESULT
+------------------------------------------------------------
+A responsive webpage layout was developed using the Bootstrap Grid System and utility classes such as container, row, col, p-4, m-5, bg-primary, text-white, and rounded.

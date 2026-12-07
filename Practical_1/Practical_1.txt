@@ -1,0 +1,70 @@
+PRACTICAL 1
+Subject : Introduction to Web Technologies (26CSE0106)
+Student : Pranjal | Roll No. 2610990901 | G9, Sem 1, BE (CSE)
+Submitted To : Dr. Abhishek Khanna, Assistant Professor, CSE, Chitkara University
+
+AIM
+------------------------------------------------------------
+Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+  Practical_1.txt
+
+Note: This practical is observation based - no program/code was written for it, so this folder has only the details file.
+
+DETAILS (theory / procedure / steps / observations)
+------------------------------------------------------------
+Theory:
+
+Client–Server Architecture is a network model in which a client sends requests to a server, and the server processes those requests and returns responses.
+
+-   Client: The browser or device that sends requests.
+
+-   Server: The computer that stores and processes website data.
+
+-   HTTP: Hypertext Transfer Protocol used for communication between the client and server.
+
+-   Request: A message sent by the client to the server.
+
+-   Response: A message returned by the server to the client.
+
+Procedure:
+
+1.  Open Google Chrome.
+
+2.  Open any website.
+
+3.  Press F12 to open Developer Tools.
+
+4.  Select the Network tab.
+
+5.  Refresh the webpage.
+
+6.  Select any request and observe its Headers, Request URL, Request Method, Status Code and Response.
+
+Observations:
+
+  ---------------------------------------------------------------------------------------
+  S. No.   Observation        Description
+  -------- ------------------ -----------------------------------------------------------
+  1        Client             Browser sends an HTTP request to the server.
+
+  2        Network Tab        Displays all network requests made by the browser.
+
+  3        Request URL        Shows the address of the requested resource.
+
+  4        Request Method     Specifies the type of request, such as GET or POST.
+
+  5        Status Code        Indicates the result of the request, e.g., 200 OK.
+
+  6        Response           Displays the data returned by the server.
+
+  7        Server             Processes the request and sends a response to the client.
+
+  8        Webpage            Displays the content received from the server.
+  ---------------------------------------------------------------------------------------
+
+RESULT
+------------------------------------------------------------
+Studied Client–Server Architecture and observed HTTP requests and responses using Browser Developer Tools.

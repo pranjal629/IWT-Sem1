@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Portal</title>
+<style>
+* {
+box-sizing: border-box;
+}
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #f3f6fb;
+color: #263238;
+}
+header {
+background: #243b67;
+color: white;
+padding: 22px 8%;
+}
+nav {
+background: #17294b;
+padding: 14px 8%;
+display: flex;
+gap: 25px;
+flex-wrap: wrap;
+}
+nav a {
+color: white;
+text-decoration: none;
+font-weight: bold;
+}
+nav a:hover {
+color: #ffd166;
+}
+main {
+padding: 30px 8%;
+}
+.card {
+background: white;
+padding: 22px;
+margin-bottom: 20px;
+border-radius: 12px;
+box-shadow: 0 3px 12px #00000012;
+}
+button {
+background: #315da8;
+color: white;
+border: none;
+padding: 11px 18px;
+border-radius: 6px;
+cursor: pointer;
+}
+button:hover {
+background: #203f78;
+}
+input, select, textarea {
+width: 100%;
+padding: 11px;
+margin: 8px 0 15px;
+border: 1px solid #ccd3df;
+border-radius: 6px;
+}
+footer {
+text-align: center;
+background: #17294b;
+color: white;
+padding: 18px;
+}
+#feedback {
+color: #187443;
+font-weight: bold;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Greenfield College Student Portal</h1>
+<p>Welcome to your academic dashboard</p>
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="academic-programs.html">Courses</a>
+<a href="college-notices.html">Notices</a>
+<a href="contact-us.html">Contact</a>
+</nav>
+<main>
+<section id="home" class="card">
+<h2>Student Dashboard</h2>
+<p>Access your academic information and college updates.</p>
+<button onclick="showMessage()">View Profile</button>
+<p id="feedback"></p>
+</section>
+<section id="courses" class="card">
+<h2>My Courses</h2>
+<ul>
+<li>Introduction to Web Technologies</li>
+<li>Programming in C</li>
+<li>Linear Algebra</li>
+</ul>
+</section>
+<section id="notices" class="card">
+<h2>Latest Notices</h2>
+<p>Internal examinations begin next Monday.</p>
+<p>Submit assignments before the deadline.</p>
+</section>
+<section id="contact" class="card">
+<h2>Contact Administration</h2>
+<form onsubmit="sendMessage(event)">
+<label for="student">Student Name</label>
+<input type="text" id="student" required>
+<label for="message">Your Message</label>
+<textarea id="message" rows="4" required></textarea>
+<button type="submit">Submit</button>
+</form>
+<p id="formFeedback"></p>
+</section>
+</main>
+<footer>
+<p>&copy; 2026 Greenfield College | Student Portal</p>
+</footer>
+<script>
+function showMessage() {
+document.getElementById("feedback").textContent =
+"Your profile is ready to view!";
+}
+function sendMessage(event) {
+event.preventDefault();
+document.getElementById("formFeedback").textContent =
+"Your message has been submitted successfully!";
+}
+</script>
+</body>
+</html>

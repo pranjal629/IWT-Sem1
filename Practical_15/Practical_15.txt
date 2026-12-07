@@ -1,0 +1,17 @@
+PRACTICAL 15
+Subject : Introduction to Web Technologies (26CSE0106)
+Student : Pranjal | Roll No. 2610990901 | G9, Sem 1, BE (CSE)
+Submitted To : Dr. Abhishek Khanna, Assistant Professor, CSE, Chitkara University
+
+AIM
+------------------------------------------------------------
+A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+  Practical_15.html
+  Practical_15.txt
+
+RESULT
+------------------------------------------------------------
+A responsive news portal was created using viewport settings, relative units, breakpoints, CSS Grid, and media queries for mobile, tablet, and desktop screens.

@@ -1,0 +1,66 @@
+PRACTICAL 20
+Subject : Introduction to Web Technologies (26CSE0106)
+Student : Pranjal | Roll No. 2610990901 | G9, Sem 1, BE (CSE)
+Submitted To : Dr. Abhishek Khanna, Assistant Professor, CSE, Chitkara University
+
+AIM
+------------------------------------------------------------
+A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+  Practical_20.html  (corrected program)
+  Practical_20_with_errors.html  (original program containing errors)
+  Practical_20.txt
+
+DETAILS (theory / procedure / steps / observations)
+------------------------------------------------------------
+Step 1: Create a webpage containing errors
+
+Step 2: Identify the errors
+
+  ----------------------------------------------------------------------------------
+  Error                                  Correction
+  -------------------------------------- -------------------------------------------
+  Missing semicolon after lightblue      Add ;
+
+  centre is not a valid CSS value        Use center
+
+  Link may point to a missing file       Create admission.html or correct the link
+
+  Image has no alternative text          Add an alt attribute
+
+  Missing viewport meta tag              Add the responsive viewport declaration
+
+  Elements may need consistent spacing   Add suitable margin and padding
+  ----------------------------------------------------------------------------------
+
+Step 3: Corrected program
+
+Step 4: Testing using Browser Developer Tools
+
+1.  Open the webpage in Google Chrome.
+
+2.  Press F12 or Ctrl + Shift + I to open Developer Tools.
+
+3.  Select the Elements tab to inspect HTML elements.
+
+4.  Select the Console tab to check JavaScript errors.
+
+5.  Select the Network tab to identify missing files and failed requests.
+
+6.  Use the Styles panel to inspect and modify CSS properties.
+
+7.  Open the webpage on different screen sizes using the Device Toolbar.
+
+Step 5: Validate the code
+
+Use the following online validators:
+
+-   HTML validation: https://validator.w3.org/
+
+-   CSS validation: https://jigsaw.w3.org/css-validator/
+
+RESULT
+------------------------------------------------------------
+HTML and CSS errors were identified and corrected using Browser Developer Tools. The webpage was tested and validated to improve alignment, navigation, and functionality.

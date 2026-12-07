@@ -1,0 +1,17 @@
+PRACTICAL 10
+Subject : Introduction to Web Technologies (26CSE0106)
+Student : Pranjal | Roll No. 2610990901 | G9, Sem 1, BE (CSE)
+Submitted To : Dr. Abhishek Khanna, Assistant Professor, CSE, Chitkara University
+
+AIM
+------------------------------------------------------------
+Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+  Practical_10.html
+  Practical_10.txt
+
+RESULT
+------------------------------------------------------------
+The student portal was improved using semantic HTML, descriptive image alternative text, meaningful form labels, keyboard focus indicators, a skip link, and accessible feedback messages.

@@ -1,0 +1,76 @@
+PRACTICAL 21
+Subject : Introduction to Web Technologies (26CSE0106)
+Student : Pranjal | Roll No. 2610990901 | G9, Sem 1, BE (CSE)
+Submitted To : Dr. Abhishek Khanna, Assistant Professor, CSE, Chitkara University
+
+AIM
+------------------------------------------------------------
+A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+  Practical_21.html
+  style.css  (external stylesheet linked from the HTML)
+  Practical_21.txt
+
+DETAILS (theory / procedure / steps / observations)
+------------------------------------------------------------
+Step 1: Create the webpage
+
+Step 2: Create the external CSS file
+
+Step 3: Browser and screen-size testing
+
+Test the webpage in:
+
+-   Google Chrome
+
+-   Mozilla Firefox
+
+-   Microsoft Edge
+
+Test different screen sizes:
+
+-   Mobile: 375px
+
+-   Tablet: 768px
+
+-   Desktop: 1366px
+
+Step 4: Optimization techniques
+
+1.  Compress images and use modern formats such as WebP.
+
+2.  Resize images according to their actual display dimensions.
+
+3.  Use loading="lazy" for images that appear below the initial viewport.
+
+4.  Use preload="metadata" for video resources.
+
+5.  Remove unused CSS rules.
+
+6.  Keep CSS in an external stylesheet.
+
+7.  Avoid unnecessarily large images and media files.
+
+8.  Test loading performance using the Chrome Developer Tools Network and Lighthouse panels.
+
+Step 5: Performance testing
+
+1.  Open the webpage in Chrome.
+
+2.  Press F12.
+
+3.  Select the Network tab.
+
+4.  Reload the webpage.
+
+5.  Observe the loading time and file sizes.
+
+6.  Open the Lighthouse tab and generate a performance report.
+
+7.  Repeat testing after optimization and compare the results.
+
+RESULT
+------------------------------------------------------------
+A responsive college event webpage was developed and tested across different browsers and screen sizes. Images, CSS, and media resources were optimized to improve loading performance.

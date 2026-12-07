@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily News Portal</title>
+<style>
+* {
+box-sizing: border-box;
+}
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #f2f4f8;
+}
+header {
+background: #17345e;
+color: white;
+padding: 2rem 5%;
+}
+nav {
+background: #102746;
+padding: 1rem 5%;
+display: flex;
+gap: 25px;
+flex-wrap: wrap;
+}
+nav a {
+color: white;
+text-decoration: none;
+}
+.container {
+width: 90%;
+max-width: 1200px;
+margin: 30px auto;
+display: grid;
+grid-template-columns: 2fr 1fr;
+gap: 25px;
+}
+.news, aside {
+background: white;
+padding: 25px;
+border-radius: 10px;
+}
+.news h2 {
+color: #244f85;
+}
+.news img {
+width: 100%;
+height: 250px;
+object-fit: cover;
+border-radius: 8px;
+}
+footer {
+background: #17345e;
+color: white;
+text-align: center;
+padding: 20px;
+}
+/* Tablet breakpoint */
+@media (max-width: 768px) {
+.container {
+grid-template-columns: 1fr;
+}
+.news img {
+height: 220px;
+}
+}
+/* Mobile breakpoint */
+@media (max-width: 480px) {
+header {
+padding: 1.2rem 5%;
+}
+header h1 {
+font-size: 1.5rem;
+}
+nav {
+flex-direction: column;
+gap: 12px;
+}
+.container {
+width: 94%;
+margin: 15px auto;
+}
+.news, aside {
+padding: 16px;
+}
+.news img {
+height: 180px;
+}
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Daily News</h1>
+<p>Your source for the latest updates</p>
+</header>
+<nav>
+<a href="#">Home</a>
+<a href="#">National</a>
+<a href="#">Sports</a>
+<a href="#">Technology</a>
+</nav>
+<main class="container">
+<section class="news">
+<h2>Technology and Innovation</h2>
+<img src="technology.png"
+alt="Modern technology and innovation">
+<p>
+Technology is transforming education,
+communication, healthcare, and businesses.
+</p>
+<h2>Education Updates</h2>
+<p>
+Educational institutions are adopting
+digital learning platforms.
+</p>
+</section>
+<aside>
+<h2>Latest Headlines</h2>
+<ul>
+<li>New technology trends</li>
+<li>University examination updates</li>
+<li>National sports news</li>
+<li>Science and research</li>
+</ul>
+</aside>
+</main>
+<footer>
+<p>&copy; 2026 Daily News Portal</p>
+</footer>
+</body>
+</html>

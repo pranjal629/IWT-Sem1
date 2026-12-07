@@ -1,0 +1,98 @@
+PRACTICAL 24
+Subject : Introduction to Web Technologies (26CSE0106)
+Student : Pranjal | Roll No. 2610990901 | G9, Sem 1, BE (CSE)
+Submitted To : Dr. Abhishek Khanna, Assistant Professor, CSE, Chitkara University
+
+AIM
+------------------------------------------------------------
+Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+  Practical_24.html
+  style.css  (external stylesheet linked from the HTML)
+  Practical_24.txt
+
+DETAILS (theory / procedure / steps / observations)
+------------------------------------------------------------
+Project Title: GREENFIELD College Website
+
+Step 1: Create the project folder
+
+Create a folder named GREENFIELD-College-Website with the following structure:
+
+GREENFIELD-College-Website/
+
+│
+
+├── index.html
+
+├── style.css
+
+└── images/
+
+├── college.png
+
+├── library.png
+
+└── campus.png
+
+Step 2: Create the HTML file
+
+Step 3: Create the CSS file
+
+Step 4: Test the website
+
+1.  Open index.html in a web browser.
+
+2.  Check the navigation links and buttons.
+
+3.  Verify that the contact form displays its feedback message.
+
+4.  Check that all images load correctly.
+
+5.  Test the website using Chrome, Firefox, and Edge.
+
+6.  Use Developer Tools to inspect HTML, CSS, and JavaScript errors.
+
+7.  Test the webpage at mobile, tablet, and desktop screen sizes.
+
+8.  Validate HTML and CSS using the W3C validators.
+
+Step 5: Optimize the website
+
+-   Compress images and use WebP format where suitable.
+
+-   Use appropriately sized images.
+
+-   Remove unnecessary CSS rules.
+
+-   Keep HTML and CSS properly organized.
+
+-   Use descriptive alternative text for images.
+
+-   Use responsive Bootstrap grid classes.
+
+-   Test loading performance using Lighthouse.
+
+Step 6: Deploy using GitHub Pages
+
+1.  Create a GitHub repository named GREENFIELD-College-Website.
+
+2.  Upload index.html, style.css, and the images folder.
+
+3.  Open repository Settings → Pages.
+
+4.  Select Deploy from a branch.
+
+5.  Choose the main branch and / (root) folder.
+
+6.  Click Save.
+
+7.  Open the published GitHub Pages link.
+
+8.  Verify the website and all its resources.
+
+RESULT
+------------------------------------------------------------
+A complete responsive college website was developed using HTML5, CSS3, and Bootstrap. The website was tested, optimized, and deployed using GitHub Pages.

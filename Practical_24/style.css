@@ -1,0 +1,111 @@
+* {
+box-sizing: border-box;
+}
+html {
+scroll-behavior: smooth;
+}
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #f5f7fb;
+color: #263238;
+}
+/* Hero Section */
+.hero {
+background: linear-gradient(
+120deg,
+#203864,
+#3977b9
+);
+color: white;
+padding: 90px 20px;
+}
+.hero h1 {
+font-size: 2.5rem;
+font-weight: bold;
+}
+.hero p {
+font-size: 1.1rem;
+margin: 18px 0 25px;
+}
+/* Common Sections */
+.section-space {
+padding-top: 55px;
+padding-bottom: 55px;
+}
+.section-title {
+text-align: center;
+color: #244f85;
+margin-bottom: 35px;
+font-weight: bold;
+}
+/* Courses */
+.courses {
+background: #eaf0f9;
+}
+.card {
+border: none;
+border-radius: 12px;
+overflow: hidden;
+transition: transform 0.3s;
+}
+.card:hover {
+transform: translateY(-7px);
+}
+.card img {
+height: 200px;
+object-fit: cover;
+}
+.card-title {
+color: #244f85;
+}
+/* Contact Form */
+.form-box {
+max-width: 650px;
+margin: auto;
+background: white;
+padding: 30px;
+border-radius: 12px;
+box-shadow: 0 4px 15px #00000012;
+}
+.form-control:focus {
+border-color: #3977b9;
+box-shadow: 0 0 0 3px #3977b933;
+}
+/* Footer */
+.footer {
+background: #203864;
+color: white;
+text-align: center;
+padding: 22px;
+}
+.footer p {
+margin: 0;
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+.hero {
+padding: 65px 15px;
+}
+.hero h1 {
+font-size: 2rem;
+}
+.section-space {
+padding-top: 35px;
+padding-bottom: 35px;
+}
+.form-box {
+padding: 20px;
+}
+}
+@media (max-width: 480px) {
+.hero h1 {
+font-size: 1.6rem;
+}
+.hero p {
+font-size: 1rem;
+}
+.section-title {
+font-size: 1.5rem;
+}
+}

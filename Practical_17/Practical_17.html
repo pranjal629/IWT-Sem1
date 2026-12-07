@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Animations</title>
+<style>
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #f3f5fb;
+text-align: center;
+}
+header {
+background: #243b67;
+color: white;
+padding: 25px;
+animation: slideDown 1s ease;
+}
+.container {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 25px;
+padding: 40px 20px;
+}
+.card {
+width: 250px;
+background: white;
+padding: 20px;
+border-radius: 12px;
+box-shadow: 0 4px 12px #00000015;
+transition: transform 0.4s, box-shadow 0.4s;
+}
+.card:hover {
+transform: translateY(-10px) scale(1.03);
+box-shadow: 0 8px 20px #00000025;
+}
+.card img {
+width: 100%;
+height: 150px;
+object-fit: cover;
+border-radius: 8px;
+transition: transform 0.5s;
+}
+.card img:hover {
+transform: rotate(3deg) scale(1.05);
+}
+button {
+background: #315da8;
+color: white;
+padding: 12px 22px;
+border: none;
+border-radius: 6px;
+cursor: pointer;
+transition: background 0.3s, transform 0.3s;
+}
+button:hover {
+background: #173b73;
+transform: scale(1.1);
+}
+.circle {
+width: 55px;
+height: 55px;
+background: #e5a52e;
+border-radius: 50%;
+margin: 20px auto;
+animation: bounce 1.5s infinite;
+}
+@keyframes bounce {
+0%, 100% {
+transform: translateY(0);
+}
+50% {
+transform: translateY(-25px);
+}
+}
+@keyframes slideDown {
+from {
+opacity: 0;
+transform: translateY(-30px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+</style>
+</head>
+<body>
+<header>
+<h1>CSS Transforms and Animations</h1>
+<p>Explore interactive web design</p>
+</header>
+<div class="container">
+<div class="card">
+<img src="laptop.jpeg" alt="Laptop">
+<h2>Laptop</h2>
+<p>Hover over the image or card.</p>
+<button>Explore</button>
+</div>
+<div class="card">
+<img src="camera.jpeg" alt="Digital camera">
+<h2>Camera</h2>
+<p>CSS transitions create smooth effects.</p>
+<button>Explore</button>
+</div>
+</div>
+<div class="circle"></div>
+</body>
+</html>

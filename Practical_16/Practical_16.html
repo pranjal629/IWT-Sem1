@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Pseudo Selectors</title>
+<style>
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #f4f6fc;
+color: #263238;
+}
+.container {
+max-width: 750px;
+margin: 50px auto;
+padding: 30px;
+background: white;
+border-radius: 12px;
+box-shadow: 0 4px 12px #00000012;
+}
+h1 {
+text-align: center;
+color: #244f85;
+}
+/* ::before pseudo-element */
+h2::before {
+content: " ★ ";
+color: #e9a323;
+}
+/* ::after pseudo-element */
+h2::after {
+content: " ✓ ";
+color: #21875c;
+}
+/* :hover pseudo-class */
+button:hover {
+background: #173b73;
+transform: scale(1.05);
+}
+/* :focus pseudo-class */
+input:focus {
+border: 2px solid #315da8;
+outline: none;
+}
+/* :first-child pseudo-class */
+li:first-child {
+color: #c24b37;
+font-weight: bold;
+}
+/* :nth-child pseudo-class */
+li:nth-child(even) {
+background: #edf2fb;
+}
+li {
+padding: 10px;
+}
+input {
+padding: 10px;
+border: 1px solid #aaa;
+border-radius: 5px;
+}
+button {
+background: #315da8;
+color: white;
+border: none;
+padding: 11px 20px;
+border-radius: 6px;
+cursor: pointer;
+transition: 0.3s;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>CSS Pseudo Selectors</h1>
+<h2>Student Activities</h2>
+<ul>
+<li>Web Development</li>
+<li>Programming</li>
+<li>Sports</li>
+<li>Cultural Events</li>
+</ul>
+<h2>Contact Information</h2>
+<input type="email"
+placeholder="Enter your email">
+<br><br>
+<button>Submit</button>
+</div>
+</body>
+</html>
